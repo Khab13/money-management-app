@@ -1,0 +1,62 @@
+.services {
+  background-color: #0069441a;
+  padding: 40px 0;
+}
+
+.service {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+.services .aboutService {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  align-items: center;
+}
+.services .aboutService p {
+  font-size: 24px;
+  line-height: 100%;
+  color: #555555;
+}
+.services .aboutService h2 {
+  font-weight: 600;
+  font-size: 60px;
+  line-height: 120%;
+  max-width: 768px;
+  text-align: center;
+}
+
+.service .solution {
+  display: flex;
+  justify-content: space-between;
+}
+
+.service .task {
+  width: 300px;
+  height: 246px;
+  border-radius: 20px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 8px;
+  background-color: #ffffff;
+}
+
+.service .task h4{
+    font-weight: 500;
+font-size: 24px;
+line-height: 30px;
+color:#2B2B2B;
+
+
+}
+
+.service .task p{
+font-weight: 400;
+font-size: 16px;
+line-height: 160%;
+color: #938F99;
+
+}

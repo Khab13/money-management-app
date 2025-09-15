@@ -1,0 +1,41 @@
+.primary{
+    font-weight: 500;
+font-size: 16px;
+line-height: 160%;
+color: #ffffff;
+width: 161px;
+height: 46px;
+opacity: 1;
+border-radius: 60px;
+padding:10px 20px;
+background-color: #5E6054;
+}
+
+.secondary{
+font-weight: 500;
+font-size: 16px;
+line-height: 160%;
+color:#5E6054;
+width: 132px;
+height: 46px;
+opacity: 1;
+border-radius: 60px;
+padding: 10px 20px; 
+background-color: #ffffff;
+margin-top: 40px;
+}
+
+
+.slider{
+width: 80px;
+height: 80px;
+opacity: 1;
+border-radius: 60px;
+padding: 28px;
+border: 1px solid #828282;
+transform: color 0.3s ease;
+}
+.slider:hover{
+    background: #006944;
+    /* transform: color 0.3s ease; */
+}

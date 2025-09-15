@@ -1,0 +1,74 @@
+
+.revolution .main {
+    display: flex;
+    column-gap: 10px;
+    row-gap: 80px;
+    margin-top: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 80px;
+}
+.revolution .revolutionize{
+    width: 410px;
+    height: 723px;
+    opacity: 1;
+    padding: 50px 30px;
+    background-color: #5E6054;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: end;
+    position: relative;
+}
+
+.revolution .revolutionize h3,span, h4{
+font-weight: 600;
+font-size: 50px;
+line-height: 120%;
+letter-spacing: 0%;
+text-align: center;
+color:#ffffff;
+}
+.revolution .revolutionize h4 {
+font-size: 40px;
+margin-bottom: 40px;
+
+}
+.revolution .revolutionize span {
+    font-weight: 275;
+    font-size: 40px;
+    margin-top: 10px;
+}
+
+/* .revolution .revolutionize button{
+font-weight: 500;
+font-size: 16px;
+line-height: 160%;
+color:#5E6054;
+width: 132px;
+height: 46px;
+opacity: 1;
+border-radius: 60px;
+padding: 10px 20px; 
+background-color: #ffffff;
+margin-top: 40px;
+
+} */
+
+.revolution .revolutionize  img:first-child{
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+.revolution .revolutionize  img:nth-child(2){
+    position: absolute;
+    top: 120px;
+    left: 0;
+}
+.revolution .logosCompany{
+    display: flex;
+    align-items: center;
+    column-gap: 100px;
+}

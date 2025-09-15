@@ -1,0 +1,101 @@
+.container {
+  max-width: 1290px;
+  margin: 0 auto;
+}
+.text-button {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 50px;
+}
+.text-button h1 {
+  font-weight: 500;
+  font-family: "Poppins";
+  font-size: 30px;
+  line-height: 100%;
+  letter-spacing: 0;
+  margin-top: 20px;
+  transition: transform 0.3s ease;
+}
+.text-button h1:hover {
+  transform: scale(1.2);
+}
+.unique {
+  font-weight: 500;
+  font-family: "Poppins";
+  font-size: 16px;
+  line-height: 100%;
+  letter-spacing: 0;
+  padding: 20px 30px;
+  border: 1px solid;
+  border-radius: 60px;
+}
+.boxes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 80px;
+  cursor: pointer;
+}
+.first-box {
+  max-width: 410px;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 1);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(230, 230, 230, 1);
+  border-radius: 10px;
+  padding-top: 20px;
+  padding-bottom: 50px;
+}
+.first-box:hover {
+  cursor: pointer;
+  box-shadow: 10px 10px 10px gray;
+  border: 0;
+  transition: 1s;
+}
+.second-box {
+  max-width: 410px;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 1);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(230, 230, 230, 1);
+  border-radius: 10px;
+  padding-top: 20px;
+  padding-bottom: 50px;
+}
+.second-box:hover {
+  cursor: pointer;
+  box-shadow: 10px 10px 10px gray;
+  transition: 1s;
+}
+.third-box {
+  max-width: 410px;
+  text-align: center;
+  background-color: rgba(255, 255, 255, 1);
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  border: 1px solid rgba(230, 230, 230, 1);
+  border-radius: 10px;
+  padding-top: 20px;
+  padding-bottom: 20px;
+}
+.third-box:hover {
+  cursor: pointer;
+  box-shadow: 10px 10px 10px gray;
+  transition: 1s;
+}
+.boxes h2 {
+  font-weight: 600;
+  font-family: "Poppins";
+  font-size: 20px;
+  line-height: 30px;
+  letter-spacing: 0;
+  color: rgba(79, 79, 79, 1);
+  margin-bottom: 8px;
+}
+.boxes p {
+  font-weight: 400;
+  font-family: "Poppins";
+  font-size: 16px;
+  line-height: 160%;
+  letter-spacing: 0;
+  color: rgba(130, 130, 130, 1);
+}

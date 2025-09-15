@@ -1,0 +1,15 @@
+@import url("./assets/styles/recet.css");
+@import url("./assets/styles/var.css");
+
+body {
+    min-height: 200vh;
+}
+
+.container {
+    max-width: 1290px;
+    margin: 0 auto;
+}
+
+section {
+    margin-bottom: 80px;
+}

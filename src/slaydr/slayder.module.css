@@ -1,0 +1,100 @@
+.slayder {
+  margin-top: 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+.slayder .aboutSlayder {
+  display: flex;
+  gap: 10px;
+  flex-direction: column;
+  align-items: center;
+}
+
+.slayder .aboutSlayder p {
+  font-weight: 500;
+  font-size: 30px;
+  line-height: 100%;
+  color: #333333;
+}
+
+.slayder .aboutSlayder h2 {
+  font-weight: 600;
+  font-size: 46px;
+  line-height: 120%;
+  color: #2b2b2b;
+}
+
+.mainSlayder {
+  display: flex;
+  gap: 30px;
+  overflow-x: hidden;
+}
+.mainSlayder .item {
+  max-width: 520px;
+  min-width: 520px;
+  height: 332px;
+  opacity: 1;
+  border-radius: 20px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  gap: 10px;
+  border: 1px solid #e0e0e0;
+}
+
+.mainSlayder .item h4 {
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 120%;
+  color: #333333;
+  text-align: left;
+}
+
+.mainSlayder .item p {
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 160%;
+  color: #333333;
+}
+
+.mainSlayder .item .user {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.mainSlayder .item .user span {
+  font-weight: 400;
+  font-size: 20px;
+  line-height: 160%;
+  color: #333333;
+}
+
+.mainSlayder .item .star {
+  margin-top: 10px;
+  
+}
+
+.btnSlayder{
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btnSlayder button:first-child img:hover{
+  transform: rotate(180deg);
+}
+.btnSlayder button:last-child img:hover{
+  transform: rotate(0deg);
+}
+.btnSlayder button:last-child img{
+  transform: rotate(180deg);
+}
+
+
+
+
+

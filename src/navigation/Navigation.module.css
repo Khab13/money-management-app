@@ -1,0 +1,26 @@
+
+
+nav .navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 27px 0;
+}
+
+nav .navbar ul{
+    display: flex;
+    gap: 20px;
+    
+}
+nav .navbar ul li{
+font-weight: 500;
+font-size: 16px;
+line-height: 160%;
+letter-spacing: 0%;
+color:  #5E6054;
+}
+
+nav hr{
+    height: 1px;
+    background-color:#E0E0E0;
+}
